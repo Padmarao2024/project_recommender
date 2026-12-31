@@ -1,0 +1,7 @@
+{
+  "version": "v20261231115610",
+  "trained_at": "2026-12-31T11:56:10Z",
+  "git_sha": "dea986494bff60c5edbbf30ef6c15881290b0821",
+  "run_id": "52960104373",
+  "models": ["popularity", "item_item", "als"]
+}
